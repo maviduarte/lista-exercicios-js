@@ -1,0 +1,143 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	text-decoration: none;
+	font-family: Segoe UI;
+}
+
+body {
+	background-image: linear-gradient(rgb(73, 25, 25), black);
+	background-repeat: no-repeat;
+	background-size: cover;
+	height: 100vh;
+	width: 100dvw;
+}
+
+.exercicios {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+
+.container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 40px;
+	gap: 20px;
+	background-color: white;
+	border-radius: 30px;
+	box-shadow: 0 5px 20px rgba(207, 128, 128, 0.589);
+	animation: jump .5s;
+}
+
+@keyframes jump {
+	from {
+		transform: scale(0);
+	}
+	to {
+		transform: scale(1);
+	}
+}
+
+.title {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+.title h1 {
+	font-size: 30px;
+}
+
+hr {
+	display: flex;
+	position: absolute;
+	position: absolute;
+	top: clamp(9%, 8dvw, 10%);
+	left: 74%;
+	transform: translate(-74%, -74%);
+	width: 100px;	
+	border: 2px solid rgb(131, 32, 32);
+	animation: slide .7s forwards;
+	margin: 5px 0 0 0;
+}
+
+@keyframes slide {
+	from {
+		transform: translateX(200px);
+	}
+	to {
+		transform: translateX(none);
+	}
+}
+
+p {
+	font-size: 18px;
+}
+
+.group-btn {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	gap: 15px;
+}
+
+.btn {
+	width: 500px;
+	line-height: 40px;
+	font-size: 18px;
+	border-radius: 10px;
+	border: 1px solid grey;
+	cursor: pointer;
+	background-color: rgb(150, 91, 91);
+	color: white;
+	font-weight: 500;
+	transition: .3s;
+	animation: jump .8s;
+}
+
+.btn:hover {
+	background-color: rgb(187, 116, 116);
+	color: black;
+	transform: scale(1.05);
+}
+
+.ref-exercicios {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;	
+}
+
+.btn-seg {
+	width: 100px;
+	line-height: 40px;
+	font-size: 15px;
+	border-radius: 10px;
+	border: 1px solid grey;
+	cursor: pointer;
+	background-color: rgb(131, 32, 32);
+	color: white;
+	font-weight: 500;
+	transition: .3s;
+	animation: jump .8s;
+}
+
+.btn-seg:hover {
+	background-color: rgb(175, 41, 41);
+	color: black;
+	transform: scale(1.05);
+}
+
+/* SEGUNDA LISTA */
+.seg-list {
+	background-image: linear-gradient(black, rgb(73, 25, 25));
+}
